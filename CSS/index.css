@@ -24,7 +24,7 @@ body {
     padding: 10px 0;
     height: 120px;
     box-sizing: border-box;
-    text-align: right;
+    text-align: -moz-right;
     color: white;
     font-size: small;
     position: relative;
@@ -36,11 +36,13 @@ body {
     height: 100vh;
 }
 
+/* 标题飘动 */
 .header h2 {
     position: absolute;
     bottom: -10%;
-    right: 0%;
-    animation: 5s ease-in-out 0s infinite alternate-reverse slideInFromLeft;
+    right: 0;
+    left: auto;
+    animation: 10s ease-in-out infinite alternate-reverse slideInFromLeft;
 }
 
 .header img {
